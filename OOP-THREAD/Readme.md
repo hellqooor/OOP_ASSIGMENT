@@ -18,7 +18,7 @@ OOP-THREAD/
 ├── src/
 │   ├── Connector.java
 │   ├── Pokemon.java
-│   ├── PokemonDAO.java
+│   ├── PokeData.java
 │   ├── PokemonFrame.java
 │   └── Main.java
 └── README.md
@@ -36,7 +36,7 @@ OOP-THREAD/
 
    * Merepresentasikan satu baris data hasil `JOIN` antara tabel `pokemon` dan `statistik`.
 
-3. **Data Access Object / DAO (`PokemonDAO.java`)**
+3. **Data Access Object / DAO (`PokeData.java`)**
 
    * Memisahkan logika SQL dari tampilan GUI.
    * Menggunakan **`PreparedStatement`** untuk seluruh query CRUD (`INSERT`, `SELECT`, `UPDATE`, `DELETE`) agar aman dari error karakter dan *SQL injection*.
@@ -71,18 +71,14 @@ OOP-THREAD/
 
 ## Screenshot Hasil Pengujian
 
-### 1. Tampilan Awal (`Ready`)
+### 1. Tampilan Awal 
 ![Tampilan Awal](screenshots/Ready.png)
 
-### 2. Create (`Add` / `Saved!`)
+### 2. Create
 ![Create Data](screenshots/Add.png)
 
-### 3. Update (`Updated!`)
+### 3. Update 
 ![Update Data](screenshots/Updated.png)
 
-### 4. Delete (`Deleted!`)
+### 4. Delete 
 ![Delete Data](screenshots/Deleted.png)
-
-### Pengujian Transaction Rollback (Opsional)
-
-Untuk menguji `rollback()`, masukkan nilai **Level** di luar rentang `1–100` (misalnya `150`) lalu klik **Save**. Database akan menolak karena melanggar constraint `CHECK`, transaksi dibatalkan otomatis, dan label status akan menampilkan pesan `Error: ...` tanpa memasukkan data setengah jadi ke tabel.
