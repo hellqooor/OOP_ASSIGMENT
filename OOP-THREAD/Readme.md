@@ -24,7 +24,6 @@ OOP-THREAD/
 └── README.md
 ```
 
-> **Catatan:** Jika Anda mengganti nama file `PokemonDAO.java` (misalnya menjadi `PokemonCRUD.java`), sesuaikan nama file pada struktur di atas.
 
 ## Fitur & Konsep yang Diterapkan
 
